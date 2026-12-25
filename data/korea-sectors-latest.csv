@@ -1,2 +1,48 @@
 # K-Export Stars Korean sector performance · as of 2026-12-24 · Source: KRX Open API · CC BY 4.0 · kexportstars.com/tools/
 market,sector_en,sector_ko,close,return_1d_pct,return_1w_pct,return_1m_pct,return_ytd_pct,excess_1m_vs_market_pp
+KOSDAQ,KOSDAQ,코스닥,737.23,-0.45,-0.84,13.31,-22.03,
+KOSPI,KOSPI,코스피,5246.43,0.44,1.8,11.69,21.74,
+KOSDAQ,IT Services,IT 서비스,762.99,-0.85,1.43,29.02,-17.39,15.71
+KOSPI,Securities,증권,4457.52,1.69,6.67,24.97,3.67,13.28
+KOSDAQ,Transport Equipment & Parts,운송장비·부품,4475.38,1.72,0.63,24.72,-15.89,11.41
+KOSPI,Machinery & Equipment,기계·장비,2227.56,-1.4,4.39,23.48,-19.2,11.79
+KOSDAQ,Metals,금속,1651.04,0.2,3.07,23.41,-11.83,10.1
+KOSPI,Construction,건설,127.49,-0.04,9.7,22.93,32.06,11.24
+KOSPI,Medical & Precision Instruments,의료·정밀기기,2044.26,-0.23,-0.65,22.84,37.88,11.15
+KOSDAQ,Telecom,통신,1213.8,-0.78,-3.0,20.62,6.58,7.31
+KOSPI,Insurance,보험,44216.99,-0.88,5.13,19.97,46.16,8.28
+KOSPI,Transport Equipment & Parts,운송장비·부품,3824.29,1.06,14.42,19.54,-19.68,7.85
+KOSPI,IT Services,IT 서비스,1197.46,3.04,7.0,18.28,-8.41,6.59
+KOSDAQ,General Services,일반서비스,3554.62,-1.99,0.79,18.03,-42.66,4.72
+KOSPI,Retail & Distribution,유통,547.47,-0.09,7.58,17.53,14.41,5.84
+KOSPI,Metals,금속,5531.8,-2.92,3.29,16.81,-14.45,5.12
+KOSDAQ,Electronics & Semiconductors,전기전자,1424.31,0.04,-2.04,14.43,-3.39,1.12
+KOSDAQ,Non-metallic Minerals,비금속,54510.79,0.06,-0.36,12.88,9.21,-0.43
+KOSDAQ,Medical & Precision Instruments,의료·정밀기기,1461.93,-1.24,0.96,12.87,-39.81,-0.44
+KOSDAQ,Machinery & Equipment,기계·장비,686.8,0.6,-3.37,12.26,4.48,-1.05
+KOSPI,Electronics & Semiconductors,전기전자,77601.98,0.75,-0.58,12.0,48.68,0.31
+KOSPI,Paper & Timber,종이·목재,191.27,0.28,1.6,11.51,-29.45,-0.18
+KOSDAQ,Financials,금융,1297.74,0.31,-0.54,11.22,-12.63,-2.09
+KOSDAQ,Other Manufacturing,기타제조,492.27,-1.07,1.82,10.99,-25.66,-2.32
+KOSDAQ,Textiles & Apparel,섬유·의류,24.38,0.16,-0.16,10.72,-41.01,-2.59
+KOSPI,Financials,금융,948.75,0.44,3.9,10.29,21.3,-1.4
+KOSDAQ,Publishing & Media,출판·매체복제,1345.23,-0.63,-2.32,8.66,-38.31,-4.65
+KOSDAQ,Transport & Warehousing,운송·창고,2900.61,-0.98,3.36,8.66,8.55,-4.65
+KOSDAQ,Construction,건설,64.55,-0.59,0.78,8.34,-20.48,-4.97
+KOSPI,Textiles & Apparel,섬유·의류,215.51,0.09,4.71,7.94,-9.39,-3.75
+KOSPI,Chemicals,화학,3940.36,-1.25,-0.08,7.84,-2.78,-3.85
+KOSPI,Utilities (Electricity & Gas),전기·가스,898.53,0.35,0.21,7.65,-34.56,-4.04
+KOSPI,Telecom,통신,545.45,1.9,4.42,7.32,13.47,-4.37
+KOSDAQ,"Food, Beverage & Tobacco",음식료·담배,3734.36,-0.12,1.91,7.01,-24.68,-6.3
+KOSPI,Transport & Warehousing,운송·창고,2237.84,0.07,4.17,6.55,20.38,-5.14
+KOSPI,General Services,일반서비스,1466.47,-0.97,0.98,6.51,11.8,-5.18
+KOSPI,Non-metallic Minerals,비금속,3205.31,-1.04,0.77,6.16,-21.18,-5.53
+KOSDAQ,Pharmaceuticals,제약,7432.2,-1.47,1.02,5.6,-44.07,-7.71
+KOSDAQ,Retail & Distribution,유통,381.87,-0.81,-1.45,5.55,-22.3,-7.76
+KOSDAQ,Chemicals,화학,1882.5,-0.93,-3.37,4.84,-24.01,-8.47
+KOSPI,Real Estate,부동산,783.31,0.62,1.03,2.88,-21.66,-8.81
+KOSPI,Pharmaceuticals,제약,16117.61,-1.33,0.29,1.04,-9.07,-10.65
+KOSDAQ,Paper & Timber,종이·목재,5286.97,0.05,0.97,-1.59,-31.33,-14.9
+KOSDAQ,Media & Entertainment,오락·문화,313.79,-0.68,1.43,-2.86,-39.47,-16.17
+KOSPI,Media & Entertainment,오락·문화,823.22,-0.45,2.08,-3.36,-43.26,-15.05
+KOSPI,"Food, Beverage & Tobacco",음식료·담배,4405.4,-2.27,-1.52,-8.47,-2.27,-20.16
