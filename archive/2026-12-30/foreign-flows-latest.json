@@ -2,10 +2,10 @@
  "meta": {
   "title": "K-Export Stars — Foreign Flow Watch (daily derived data)",
   "as_of_trading_day": "2026-12-30",
-  "generated_at_utc": "2026-12-30T17:04:32+00:00",
+  "generated_at_utc": "2026-12-31T17:04:32+00:00",
   "universe": "2537 KOSPI/KOSDAQ common stocks (SPACs, ETFs, preferred excluded)",
   "methodology": "Daily investor net-buy (shares) from Korea Investment & Securities OpenAPI, valued at each day's close. 5d/20d figures are sums over trading days. Derived aggregates only — no raw time series.",
-  "usd_krw": 1335.08,
+  "usd_krw": 1328.67,
   "license": "CC BY 4.0 — cite 'K-Export Stars (kexportstars.com)'",
   "home": "https://kexportstars.com/foreign-flow-watch/",
   "note": "Positive = net buying, negative = net selling. KRW values are approximate (shares x daily close). Not investment advice."
@@ -16,73 +16,73 @@
     "ticker": "064400",
     "name_en": "LG CNS",
     "market": "KOSPI",
-    "close_krw": 107200,
+    "close_krw": 106600,
     "foreign_net_1d_shares": 207851,
-    "foreign_net_1d_krw": 22281627200,
+    "foreign_net_1d_krw": 22156916600,
     "foreign_net_5d_shares": 688410,
-    "foreign_net_5d_krw": 71389043000,
-    "foreign_net_1d_usd": 16689358,
-    "foreign_net_5d_usd": 53471736
+    "foreign_net_5d_krw": 71264332400,
+    "foreign_net_1d_usd": 16676011,
+    "foreign_net_5d_usd": 53635839
    },
    {
     "ticker": "003670",
     "name_en": "POSCO FUTURE M",
     "market": "KOSPI",
-    "close_krw": 185100,
+    "close_krw": 185800,
     "foreign_net_1d_shares": 111089,
-    "foreign_net_1d_krw": 20562573900,
+    "foreign_net_1d_krw": 20640336200,
     "foreign_net_5d_shares": 319601,
-    "foreign_net_5d_krw": 56799344700,
-    "foreign_net_1d_usd": 15401755,
-    "foreign_net_5d_usd": 42543778
+    "foreign_net_5d_krw": 56877107000,
+    "foreign_net_1d_usd": 15534584,
+    "foreign_net_5d_usd": 42807548
    },
    {
     "ticker": "028260",
     "name_en": "SAMSUNG C&T CORPORATION",
     "market": "KOSPI",
-    "close_krw": 298500,
+    "close_krw": 299000,
     "foreign_net_1d_shares": 57668,
-    "foreign_net_1d_krw": 17213898000,
+    "foreign_net_1d_krw": 17242732000,
     "foreign_net_5d_shares": -165051,
-    "foreign_net_5d_krw": -54026628000,
-    "foreign_net_1d_usd": 12893533,
-    "foreign_net_5d_usd": -40466961
+    "foreign_net_5d_krw": -53997794000,
+    "foreign_net_1d_usd": 12977437,
+    "foreign_net_5d_usd": -40640484
    },
    {
     "ticker": "086520",
     "name_en": "ECOPRO CO., LTD",
     "market": "KOSDAQ",
-    "close_krw": 78700,
+    "close_krw": 79000,
     "foreign_net_1d_shares": 206721,
-    "foreign_net_1d_krw": 16268942700,
+    "foreign_net_1d_krw": 16330959000,
     "foreign_net_5d_shares": 356582,
-    "foreign_net_5d_krw": 27599975100,
-    "foreign_net_1d_usd": 12185744,
-    "foreign_net_5d_usd": 20672901
+    "foreign_net_5d_krw": 27661991400,
+    "foreign_net_1d_usd": 12291207,
+    "foreign_net_5d_usd": 20819308
    },
    {
     "ticker": "207940",
     "name_en": "SAMSUNG BIOLOGICS",
     "market": "KOSPI",
-    "close_krw": 1588000,
+    "close_krw": 1591000,
     "foreign_net_1d_shares": 10031,
-    "foreign_net_1d_krw": 15929228000,
+    "foreign_net_1d_krw": 15959321000,
     "foreign_net_5d_shares": 5627,
-    "foreign_net_5d_krw": 9417198000,
-    "foreign_net_1d_usd": 11931291,
-    "foreign_net_5d_usd": 7053658
+    "foreign_net_5d_krw": 9447291000,
+    "foreign_net_1d_usd": 12011501,
+    "foreign_net_5d_usd": 7110336
    },
    {
     "ticker": "079550",
     "name_en": "LIG Defense&Aerospace",
     "market": "KOSPI",
-    "close_krw": 457000,
+    "close_krw": 455000,
     "foreign_net_1d_shares": 33313,
-    "foreign_net_1d_krw": 15224041000,
+    "foreign_net_1d_krw": 15157415000,
     "foreign_net_5d_shares": 90726,
-    "foreign_net_5d_krw": 41130071500,
-    "foreign_net_1d_usd": 11403093,
-    "foreign_net_5d_usd": 30807197
+    "foreign_net_5d_krw": 41063445500,
+    "foreign_net_1d_usd": 11407960,
+    "foreign_net_5d_usd": 30905676
    },
    {
     "ticker": "003490",
@@ -93,104 +93,104 @@
     "foreign_net_1d_krw": 10646529300,
     "foreign_net_5d_shares": 1176513,
     "foreign_net_5d_krw": 34874390050,
-    "foreign_net_1d_usd": 7974451,
-    "foreign_net_5d_usd": 26121574
+    "foreign_net_1d_usd": 8012922,
+    "foreign_net_5d_usd": 26247593
    },
    {
     "ticker": "007660",
     "name_en": "ISUPETASYS",
     "market": "KOSPI",
-    "close_krw": 73700,
+    "close_krw": 73400,
     "foreign_net_1d_shares": 141389,
-    "foreign_net_1d_krw": 10420369300,
+    "foreign_net_1d_krw": 10377952600,
     "foreign_net_5d_shares": 349684,
-    "foreign_net_5d_krw": 25791791300,
-    "foreign_net_1d_usd": 7805053,
-    "foreign_net_5d_usd": 19318537
+    "foreign_net_5d_krw": 25749374600,
+    "foreign_net_1d_usd": 7810782,
+    "foreign_net_5d_usd": 19379811
    },
    {
     "ticker": "034730",
     "name_en": "SK",
     "market": "KOSPI",
-    "close_krw": 518000,
+    "close_krw": 520000,
     "foreign_net_1d_shares": 19113,
-    "foreign_net_1d_krw": 9900534000,
+    "foreign_net_1d_krw": 9938760000,
     "foreign_net_5d_shares": 12553,
-    "foreign_net_5d_krw": 6516819000,
-    "foreign_net_1d_usd": 7415686,
-    "foreign_net_5d_usd": 4881220
+    "foreign_net_5d_krw": 6555045000,
+    "foreign_net_1d_usd": 7480232,
+    "foreign_net_5d_usd": 4933539
    },
    {
     "ticker": "352820",
     "name_en": "HYBE",
     "market": "KOSPI",
-    "close_krw": 190200,
+    "close_krw": 191700,
     "foreign_net_1d_shares": 48763,
-    "foreign_net_1d_krw": 9274722600,
+    "foreign_net_1d_krw": 9347867100,
     "foreign_net_5d_shares": 84146,
-    "foreign_net_5d_krw": 15514702300,
-    "foreign_net_1d_usd": 6946942,
-    "foreign_net_5d_usd": 11620804
+    "foreign_net_5d_krw": 15587846800,
+    "foreign_net_1d_usd": 7035507,
+    "foreign_net_5d_usd": 11731917
    },
    {
     "ticker": "323280",
     "name_en": "TAESUNG",
     "market": "KOSDAQ",
-    "close_krw": 51800,
+    "close_krw": 51900,
     "foreign_net_1d_shares": 172851,
-    "foreign_net_1d_krw": 8953681800,
+    "foreign_net_1d_krw": 8970966900,
     "foreign_net_5d_shares": 206598,
-    "foreign_net_5d_krw": 10631078900,
-    "foreign_net_1d_usd": 6706476,
-    "foreign_net_5d_usd": 7962878
+    "foreign_net_5d_krw": 10648364000,
+    "foreign_net_1d_usd": 6751840,
+    "foreign_net_5d_usd": 8014303
    },
    {
     "ticker": "128940",
     "name_en": "HanmiPharm",
     "market": "KOSPI",
-    "close_krw": 451000,
+    "close_krw": 451500,
     "foreign_net_1d_shares": 17489,
-    "foreign_net_1d_krw": 7887539000,
+    "foreign_net_1d_krw": 7896283500,
     "foreign_net_5d_shares": 36901,
-    "foreign_net_5d_krw": 16622578500,
-    "foreign_net_1d_usd": 5907915,
-    "foreign_net_5d_usd": 12450624
-   },
-   {
-    "ticker": "042510",
-    "name_en": "RaonSecure Co., Ltd.",
-    "market": "KOSDAQ",
-    "close_krw": 28250,
-    "foreign_net_1d_shares": 272837,
-    "foreign_net_1d_krw": 7707645250,
-    "foreign_net_5d_shares": 515687,
-    "foreign_net_5d_krw": 14734365250,
-    "foreign_net_1d_usd": 5773171,
-    "foreign_net_5d_usd": 11036317
+    "foreign_net_5d_krw": 16631323000,
+    "foreign_net_1d_usd": 5942998,
+    "foreign_net_5d_usd": 12517271
    },
    {
     "ticker": "054920",
     "name_en": "Hancom WITH",
     "market": "KOSDAQ",
-    "close_krw": 8480,
+    "close_krw": 8470,
     "foreign_net_1d_shares": 903798,
-    "foreign_net_1d_krw": 7664207040,
+    "foreign_net_1d_krw": 7655169060,
     "foreign_net_5d_shares": 641347,
-    "foreign_net_5d_krw": 5805565570,
-    "foreign_net_1d_usd": 5740635,
-    "foreign_net_5d_usd": 4348478
+    "foreign_net_5d_krw": 5796527590,
+    "foreign_net_1d_usd": 5761528,
+    "foreign_net_5d_usd": 4362654
+   },
+   {
+    "ticker": "042510",
+    "name_en": "RaonSecure Co., Ltd.",
+    "market": "KOSDAQ",
+    "close_krw": 28050,
+    "foreign_net_1d_shares": 272837,
+    "foreign_net_1d_krw": 7653077850,
+    "foreign_net_5d_shares": 515687,
+    "foreign_net_5d_krw": 14679797850,
+    "foreign_net_1d_usd": 5759954,
+    "foreign_net_5d_usd": 11048490
    },
    {
     "ticker": "267260",
     "name_en": "HD HYUNDAI ELECTRIC",
     "market": "KOSPI",
-    "close_krw": 574000,
+    "close_krw": 575000,
     "foreign_net_1d_shares": 12380,
-    "foreign_net_1d_krw": 7106120000,
+    "foreign_net_1d_krw": 7118500000,
     "foreign_net_5d_shares": 24558,
-    "foreign_net_5d_krw": 14250285000,
-    "foreign_net_1d_usd": 5322618,
-    "foreign_net_5d_usd": 10673732
+    "foreign_net_5d_krw": 14262665000,
+    "foreign_net_1d_usd": 5357613,
+    "foreign_net_5d_usd": 10734542
    },
    {
     "ticker": "010140",
@@ -201,56 +201,56 @@
     "foreign_net_1d_krw": 6797579320,
     "foreign_net_5d_shares": 1772841,
     "foreign_net_5d_krw": 27720005770,
-    "foreign_net_1d_usd": 5091515,
-    "foreign_net_5d_usd": 20762806
+    "foreign_net_1d_usd": 5116078,
+    "foreign_net_5d_usd": 20862972
    },
    {
     "ticker": "263860",
     "name_en": "GENIANS, INC.",
     "market": "KOSDAQ",
-    "close_krw": 94300,
+    "close_krw": 91400,
     "foreign_net_1d_shares": 68708,
-    "foreign_net_1d_krw": 6479164400,
+    "foreign_net_1d_krw": 6279911200,
     "foreign_net_5d_shares": 338983,
-    "foreign_net_5d_krw": 25254474800,
-    "foreign_net_1d_usd": 4853016,
-    "foreign_net_5d_usd": 18916077
+    "foreign_net_5d_krw": 25055221600,
+    "foreign_net_1d_usd": 4726464,
+    "foreign_net_5d_usd": 18857369
    },
    {
     "ticker": "277810",
     "name_en": "Rainbow Robotics",
     "market": "KOSDAQ",
-    "close_krw": 559000,
+    "close_krw": 555000,
     "foreign_net_1d_shares": 11255,
-    "foreign_net_1d_krw": 6291545000,
+    "foreign_net_1d_krw": 6246525000,
     "foreign_net_5d_shares": 44661,
-    "foreign_net_5d_krw": 24059489000,
-    "foreign_net_1d_usd": 4712486,
-    "foreign_net_5d_usd": 18021010
-   },
-   {
-    "ticker": "052400",
-    "name_en": "KONA I CO.,LTD.",
-    "market": "KOSDAQ",
-    "close_krw": 35050,
-    "foreign_net_1d_shares": 168104,
-    "foreign_net_1d_krw": 5892045200,
-    "foreign_net_5d_shares": 394913,
-    "foreign_net_5d_krw": 12893709800,
-    "foreign_net_1d_usd": 4413253,
-    "foreign_net_5d_usd": 9657631
+    "foreign_net_5d_krw": 24014469000,
+    "foreign_net_1d_usd": 4701337,
+    "foreign_net_5d_usd": 18074065
    },
    {
     "ticker": "272210",
     "name_en": "HANWHA SYSTEMS",
     "market": "KOSPI",
-    "close_krw": 81100,
+    "close_krw": 81300,
     "foreign_net_1d_shares": 70656,
-    "foreign_net_1d_krw": 5730201600,
+    "foreign_net_1d_krw": 5744332800,
     "foreign_net_5d_shares": 306944,
-    "foreign_net_5d_krw": 24019205800,
-    "foreign_net_1d_usd": 4292029,
-    "foreign_net_5d_usd": 17990837
+    "foreign_net_5d_krw": 24033337000,
+    "foreign_net_1d_usd": 4323370,
+    "foreign_net_5d_usd": 18088266
+   },
+   {
+    "ticker": "052400",
+    "name_en": "KONA I CO.,LTD.",
+    "market": "KOSDAQ",
+    "close_krw": 34100,
+    "foreign_net_1d_shares": 168104,
+    "foreign_net_1d_krw": 5732346400,
+    "foreign_net_5d_shares": 394913,
+    "foreign_net_5d_krw": 12734011000,
+    "foreign_net_1d_usd": 4314349,
+    "foreign_net_5d_usd": 9584028
    }
   ],
   "foreign_top_sells_1d_by_value": [
@@ -258,73 +258,73 @@
     "ticker": "005930",
     "name_en": "SamsungElectronics",
     "market": "KOSPI",
-    "close_krw": 176500,
+    "close_krw": 176100,
     "foreign_net_1d_shares": -1585456,
-    "foreign_net_1d_krw": -279832984000,
+    "foreign_net_1d_krw": -279198801600,
     "foreign_net_5d_shares": -2620619,
-    "foreign_net_5d_krw": -470385850800,
-    "foreign_net_1d_usd": -209600169,
-    "foreign_net_5d_usd": -352327850
+    "foreign_net_5d_krw": -469751668400,
+    "foreign_net_1d_usd": -210134038,
+    "foreign_net_5d_usd": -353550282
    },
    {
     "ticker": "009150",
     "name_en": "SamsungElectroMechanics",
     "market": "KOSPI",
-    "close_krw": 887000,
+    "close_krw": 888000,
     "foreign_net_1d_shares": -73424,
-    "foreign_net_1d_krw": -65127088000,
+    "foreign_net_1d_krw": -65200512000,
     "foreign_net_5d_shares": -78175,
-    "foreign_net_5d_krw": -69277881000,
-    "foreign_net_1d_usd": -48781414,
-    "foreign_net_5d_usd": -51890436
+    "foreign_net_5d_krw": -69351305000,
+    "foreign_net_1d_usd": -49072012,
+    "foreign_net_5d_usd": -52196033
    },
    {
     "ticker": "005380",
     "name_en": "HyundaiMotor",
     "market": "KOSPI",
-    "close_krw": 318500,
+    "close_krw": 317500,
     "foreign_net_1d_shares": -74862,
-    "foreign_net_1d_krw": -23843547000,
+    "foreign_net_1d_krw": -23768685000,
     "foreign_net_5d_shares": -227254,
-    "foreign_net_5d_krw": -72245871000,
-    "foreign_net_1d_usd": -17859265,
-    "foreign_net_5d_usd": -54113516
+    "foreign_net_5d_krw": -72171009000,
+    "foreign_net_1d_usd": -17889080,
+    "foreign_net_5d_usd": -54318233
    },
    {
     "ticker": "196170",
     "name_en": "Alteogen Inc.",
     "market": "KOSDAQ",
-    "close_krw": 191200,
+    "close_krw": 190200,
     "foreign_net_1d_shares": -66922,
-    "foreign_net_1d_krw": -12795486400,
+    "foreign_net_1d_krw": -12728564400,
     "foreign_net_5d_shares": 142354,
-    "foreign_net_5d_krw": 25092397700,
-    "foreign_net_1d_usd": -9584060,
-    "foreign_net_5d_usd": 18794678
+    "foreign_net_5d_krw": 25159319700,
+    "foreign_net_1d_usd": -9579929,
+    "foreign_net_5d_usd": 18935717
    },
    {
     "ticker": "310210",
     "name_en": "Voronoi, Inc.",
     "market": "KOSDAQ",
-    "close_krw": 227500,
+    "close_krw": 226000,
     "foreign_net_1d_shares": -46765,
-    "foreign_net_1d_krw": -10639037500,
+    "foreign_net_1d_krw": -10568890000,
     "foreign_net_5d_shares": -51185,
-    "foreign_net_5d_krw": -13085661000,
-    "foreign_net_1d_usd": -7968839,
-    "foreign_net_5d_usd": -9801406
+    "foreign_net_5d_krw": -13015513500,
+    "foreign_net_1d_usd": -7954488,
+    "foreign_net_5d_usd": -9795896
    },
    {
     "ticker": "000250",
     "name_en": "SAM CHUN DANG PHARM CO. LTD",
     "market": "KOSDAQ",
-    "close_krw": 259000,
+    "close_krw": 261000,
     "foreign_net_1d_shares": -40113,
-    "foreign_net_1d_krw": -10389267000,
+    "foreign_net_1d_krw": -10469493000,
     "foreign_net_5d_shares": -23300,
-    "foreign_net_5d_krw": -6716491700,
-    "foreign_net_1d_usd": -7781756,
-    "foreign_net_5d_usd": -5030779
+    "foreign_net_5d_krw": -6796717700,
+    "foreign_net_1d_usd": -7879679,
+    "foreign_net_5d_usd": -5115429
    },
    {
     "ticker": "278470",
@@ -335,20 +335,20 @@
     "foreign_net_1d_krw": -10303212000,
     "foreign_net_5d_shares": -50942,
     "foreign_net_5d_krw": -15038787500,
-    "foreign_net_1d_usd": -7717300,
-    "foreign_net_5d_usd": -11264335
+    "foreign_net_1d_usd": -7754530,
+    "foreign_net_5d_usd": -11318677
    },
    {
     "ticker": "010060",
     "name_en": "OCI Holdings Company Ltd.",
     "market": "KOSPI",
-    "close_krw": 234000,
+    "close_krw": 233500,
     "foreign_net_1d_shares": -40063,
-    "foreign_net_1d_krw": -9374742000,
+    "foreign_net_1d_krw": -9354710500,
     "foreign_net_5d_shares": -33309,
-    "foreign_net_5d_krw": -9224503600,
-    "foreign_net_1d_usd": -7021858,
-    "foreign_net_5d_usd": -6909327
+    "foreign_net_5d_krw": -9204472100,
+    "foreign_net_1d_usd": -7040657,
+    "foreign_net_5d_usd": -6927583
    },
    {
     "ticker": "006800",
@@ -359,8 +359,8 @@
     "foreign_net_1d_krw": -8824751000,
     "foreign_net_5d_shares": -1026315,
     "foreign_net_5d_krw": -27231469650,
-    "foreign_net_1d_usd": -6609904,
-    "foreign_net_5d_usd": -20396883
+    "foreign_net_1d_usd": -6641793,
+    "foreign_net_5d_usd": -20495284
    },
    {
     "ticker": "053800",
@@ -371,32 +371,32 @@
     "foreign_net_1d_krw": -8738145000,
     "foreign_net_5d_shares": -133204,
     "foreign_net_5d_krw": -48277703000,
-    "foreign_net_1d_usd": -6545035,
-    "foreign_net_5d_usd": -36160908
+    "foreign_net_1d_usd": -6576610,
+    "foreign_net_5d_usd": -36335359
    },
    {
     "ticker": "012330",
     "name_en": "HyundaiMobis",
     "market": "KOSPI",
-    "close_krw": 464000,
+    "close_krw": 462500,
     "foreign_net_1d_shares": -18746,
-    "foreign_net_1d_krw": -8698144000,
+    "foreign_net_1d_krw": -8670025000,
     "foreign_net_5d_shares": -85467,
-    "foreign_net_5d_krw": -39250542500,
-    "foreign_net_1d_usd": -6515073,
-    "foreign_net_5d_usd": -29399395
+    "foreign_net_5d_krw": -39222423500,
+    "foreign_net_1d_usd": -6525341,
+    "foreign_net_5d_usd": -29520063
    },
    {
     "ticker": "373220",
     "name_en": "LG Energy Solution",
     "market": "KOSPI",
-    "close_krw": 365000,
+    "close_krw": 367000,
     "foreign_net_1d_shares": -22026,
-    "foreign_net_1d_krw": -8039490000,
+    "foreign_net_1d_krw": -8083542000,
     "foreign_net_5d_shares": 1563,
-    "foreign_net_5d_krw": -289664000,
-    "foreign_net_1d_usd": -6021729,
-    "foreign_net_5d_usd": -216964
+    "foreign_net_5d_krw": -333716000,
+    "foreign_net_1d_usd": -6083935,
+    "foreign_net_5d_usd": -251165
    },
    {
     "ticker": "095610",
@@ -407,92 +407,92 @@
     "foreign_net_1d_krw": -7793446500,
     "foreign_net_5d_shares": -325583,
     "foreign_net_5d_krw": -34278719900,
-    "foreign_net_1d_usd": -5837438,
-    "foreign_net_5d_usd": -25675406
+    "foreign_net_1d_usd": -5865600,
+    "foreign_net_5d_usd": -25799272
    },
    {
     "ticker": "445680",
     "name_en": "Curiox Biosystems Co., Ltd.",
     "market": "KOSDAQ",
-    "close_krw": 78200,
+    "close_krw": 78000,
     "foreign_net_1d_shares": -95409,
-    "foreign_net_1d_krw": -7460983800,
+    "foreign_net_1d_krw": -7441902000,
     "foreign_net_5d_shares": -224139,
-    "foreign_net_5d_krw": -15148538600,
-    "foreign_net_1d_usd": -5588417,
-    "foreign_net_5d_usd": -11346540
+    "foreign_net_5d_krw": -15129456800,
+    "foreign_net_1d_usd": -5601016,
+    "foreign_net_5d_usd": -11386918
    },
    {
     "ticker": "071050",
     "name_en": "KOREA INVESTMENT HOLDINGS",
     "market": "KOSPI",
-    "close_krw": 154300,
+    "close_krw": 154100,
     "foreign_net_1d_shares": -47617,
-    "foreign_net_1d_krw": -7347303100,
+    "foreign_net_1d_krw": -7337779700,
     "foreign_net_5d_shares": -179494,
-    "foreign_net_5d_krw": -26954199900,
-    "foreign_net_1d_usd": -5503268,
-    "foreign_net_5d_usd": -20189203
+    "foreign_net_5d_krw": -26944676500,
+    "foreign_net_1d_usd": -5522650,
+    "foreign_net_5d_usd": -20279434
    },
    {
     "ticker": "486990",
     "name_en": "Nota Inc.",
     "market": "KOSDAQ",
-    "close_krw": 23200,
+    "close_krw": 23550,
     "foreign_net_1d_shares": -270967,
-    "foreign_net_1d_krw": -6286434400,
+    "foreign_net_1d_krw": -6381272850,
     "foreign_net_5d_shares": 74901,
-    "foreign_net_5d_krw": 948256970,
-    "foreign_net_1d_usd": -4708658,
-    "foreign_net_5d_usd": 710262
+    "foreign_net_5d_krw": 853418520,
+    "foreign_net_1d_usd": -4802752,
+    "foreign_net_5d_usd": 642310
    },
    {
     "ticker": "009830",
     "name_en": "HANWHA SOLUTIONS",
     "market": "KOSPI",
-    "close_krw": 27200,
+    "close_krw": 27300,
     "foreign_net_1d_shares": -227607,
-    "foreign_net_1d_krw": -6190910400,
+    "foreign_net_1d_krw": -6213671100,
     "foreign_net_5d_shares": -56860,
-    "foreign_net_5d_krw": -2019568550,
-    "foreign_net_1d_usd": -4637108,
-    "foreign_net_5d_usd": -1512695
+    "foreign_net_5d_krw": -2042329250,
+    "foreign_net_1d_usd": -4676610,
+    "foreign_net_5d_usd": -1537123
    },
    {
     "ticker": "066570",
     "name_en": "LGELECTRONICS",
     "market": "KOSPI",
-    "close_krw": 169000,
+    "close_krw": 168200,
     "foreign_net_1d_shares": -36503,
-    "foreign_net_1d_krw": -6169007000,
+    "foreign_net_1d_krw": -6139804600,
     "foreign_net_5d_shares": -304329,
-    "foreign_net_5d_krw": -51921335800,
-    "foreign_net_1d_usd": -4620702,
-    "foreign_net_5d_usd": -38890057
+    "foreign_net_5d_krw": -51892133400,
+    "foreign_net_1d_usd": -4621015,
+    "foreign_net_5d_usd": -39055696
    },
    {
     "ticker": "226950",
     "name_en": "Olix Pharmaceuticals, Inc.",
     "market": "KOSDAQ",
-    "close_krw": 116400,
+    "close_krw": 115900,
     "foreign_net_1d_shares": -52351,
-    "foreign_net_1d_krw": -6093656400,
+    "foreign_net_1d_krw": -6067480900,
     "foreign_net_5d_shares": 18363,
-    "foreign_net_5d_krw": 1349466700,
-    "foreign_net_1d_usd": -4564263,
-    "foreign_net_5d_usd": 1010776
+    "foreign_net_5d_krw": 1375642200,
+    "foreign_net_1d_usd": -4566582,
+    "foreign_net_5d_usd": 1035353
    },
    {
     "ticker": "004170",
     "name_en": "Shinsegae Co.,Ltd",
     "market": "KOSPI",
-    "close_krw": 293000,
+    "close_krw": 291000,
     "foreign_net_1d_shares": -20605,
-    "foreign_net_1d_krw": -6037265000,
+    "foreign_net_1d_krw": -5996055000,
     "foreign_net_5d_shares": -73856,
-    "foreign_net_5d_krw": -21323507500,
-    "foreign_net_1d_usd": -4522025,
-    "foreign_net_5d_usd": -15971708
+    "foreign_net_5d_krw": -21282297500,
+    "foreign_net_1d_usd": -4512825,
+    "foreign_net_5d_usd": -16017745
    }
   ],
   "foreign_top_buys_5d_by_value": [
@@ -500,73 +500,73 @@
     "ticker": "006400",
     "name_en": "SAMSUNG SDI CO.,LTD.",
     "market": "KOSPI",
-    "close_krw": 472000,
+    "close_krw": 473500,
     "foreign_net_1d_shares": 10141,
-    "foreign_net_1d_krw": 4786552000,
+    "foreign_net_1d_krw": 4801763500,
     "foreign_net_5d_shares": 462301,
-    "foreign_net_5d_krw": 210935194000,
-    "foreign_net_1d_usd": 3585217,
-    "foreign_net_5d_usd": 157994428
+    "foreign_net_5d_krw": 210950405500,
+    "foreign_net_1d_usd": 3613962,
+    "foreign_net_5d_usd": 158768090
    },
    {
     "ticker": "000660",
     "name_en": "SK hynix",
     "market": "KOSPI",
-    "close_krw": 1129000,
+    "close_krw": 1124000,
     "foreign_net_1d_shares": 4773,
-    "foreign_net_1d_krw": 5388717000,
+    "foreign_net_1d_krw": 5364852000,
     "foreign_net_5d_shares": 81246,
-    "foreign_net_5d_krw": 83657151000,
-    "foreign_net_1d_usd": 4036250,
-    "foreign_net_5d_usd": 62660780
+    "foreign_net_5d_krw": 83633286000,
+    "foreign_net_1d_usd": 4037761,
+    "foreign_net_5d_usd": 62945113
    },
    {
     "ticker": "064400",
     "name_en": "LG CNS",
     "market": "KOSPI",
-    "close_krw": 107200,
+    "close_krw": 106600,
     "foreign_net_1d_shares": 207851,
-    "foreign_net_1d_krw": 22281627200,
+    "foreign_net_1d_krw": 22156916600,
     "foreign_net_5d_shares": 688410,
-    "foreign_net_5d_krw": 71389043000,
-    "foreign_net_1d_usd": 16689358,
-    "foreign_net_5d_usd": 53471736
+    "foreign_net_5d_krw": 71264332400,
+    "foreign_net_1d_usd": 16676011,
+    "foreign_net_5d_usd": 53635839
    },
    {
     "ticker": "068270",
     "name_en": "Celltrion",
     "market": "KOSPI",
-    "close_krw": 232000,
+    "close_krw": 232500,
     "foreign_net_1d_shares": -15061,
-    "foreign_net_1d_krw": -3494152000,
+    "foreign_net_1d_krw": -3501682500,
     "foreign_net_5d_shares": 263486,
-    "foreign_net_5d_krw": 57561229500,
-    "foreign_net_1d_usd": -2617186,
-    "foreign_net_5d_usd": 43114444
+    "foreign_net_5d_krw": 57553699000,
+    "foreign_net_1d_usd": -2635479,
+    "foreign_net_5d_usd": 43316773
    },
    {
     "ticker": "003670",
     "name_en": "POSCO FUTURE M",
     "market": "KOSPI",
-    "close_krw": 185100,
+    "close_krw": 185800,
     "foreign_net_1d_shares": 111089,
-    "foreign_net_1d_krw": 20562573900,
+    "foreign_net_1d_krw": 20640336200,
     "foreign_net_5d_shares": 319601,
-    "foreign_net_5d_krw": 56799344700,
-    "foreign_net_1d_usd": 15401755,
-    "foreign_net_5d_usd": 42543778
+    "foreign_net_5d_krw": 56877107000,
+    "foreign_net_1d_usd": 15534584,
+    "foreign_net_5d_usd": 42807548
    },
    {
     "ticker": "079550",
     "name_en": "LIG Defense&Aerospace",
     "market": "KOSPI",
-    "close_krw": 457000,
+    "close_krw": 455000,
     "foreign_net_1d_shares": 33313,
-    "foreign_net_1d_krw": 15224041000,
+    "foreign_net_1d_krw": 15157415000,
     "foreign_net_5d_shares": 90726,
-    "foreign_net_5d_krw": 41130071500,
-    "foreign_net_1d_usd": 11403093,
-    "foreign_net_5d_usd": 30807197
+    "foreign_net_5d_krw": 41063445500,
+    "foreign_net_1d_usd": 11407960,
+    "foreign_net_5d_usd": 30905676
    },
    {
     "ticker": "003490",
@@ -577,32 +577,32 @@
     "foreign_net_1d_krw": 10646529300,
     "foreign_net_5d_shares": 1176513,
     "foreign_net_5d_krw": 34874390050,
-    "foreign_net_1d_usd": 7974451,
-    "foreign_net_5d_usd": 26121574
+    "foreign_net_1d_usd": 8012922,
+    "foreign_net_5d_usd": 26247593
    },
    {
     "ticker": "178320",
     "name_en": "SEOJIN SYSTEM CO., LTD",
     "market": "KOSDAQ",
-    "close_krw": 38000,
+    "close_krw": 37950,
     "foreign_net_1d_shares": 83567,
-    "foreign_net_1d_krw": 3175546000,
+    "foreign_net_1d_krw": 3171367650,
     "foreign_net_5d_shares": 973819,
-    "foreign_net_5d_krw": 34424841200,
-    "foreign_net_1d_usd": 2378544,
-    "foreign_net_5d_usd": 25784854
+    "foreign_net_5d_krw": 34420662850,
+    "foreign_net_1d_usd": 2386874,
+    "foreign_net_5d_usd": 25906103
    },
    {
     "ticker": "298040",
     "name_en": "HYOSUNG HEAVY INDUSTRIES",
     "market": "KOSPI",
-    "close_krw": 2225000,
+    "close_krw": 2231000,
     "foreign_net_1d_shares": -2408,
-    "foreign_net_1d_krw": -5357800000,
+    "foreign_net_1d_krw": -5372248000,
     "foreign_net_5d_shares": 14352,
-    "foreign_net_5d_krw": 33180031000,
-    "foreign_net_1d_usd": -4013093,
-    "foreign_net_5d_usd": 24852467
+    "foreign_net_5d_krw": 33165583000,
+    "foreign_net_1d_usd": -4043327,
+    "foreign_net_5d_usd": 24961489
    },
    {
     "ticker": "010140",
@@ -613,8 +613,8 @@
     "foreign_net_1d_krw": 6797579320,
     "foreign_net_5d_shares": 1772841,
     "foreign_net_5d_krw": 27720005770,
-    "foreign_net_1d_usd": 5091515,
-    "foreign_net_5d_usd": 20762806
+    "foreign_net_1d_usd": 5116078,
+    "foreign_net_5d_usd": 20862972
    },
    {
     "ticker": "353200",
@@ -625,20 +625,20 @@
     "foreign_net_1d_krw": -1367957400,
     "foreign_net_5d_shares": 350160,
     "foreign_net_5d_krw": 27672409900,
-    "foreign_net_1d_usd": -1024626,
-    "foreign_net_5d_usd": 20727156
+    "foreign_net_1d_usd": -1029569,
+    "foreign_net_5d_usd": 20827150
    },
    {
     "ticker": "086520",
     "name_en": "ECOPRO CO., LTD",
     "market": "KOSDAQ",
-    "close_krw": 78700,
+    "close_krw": 79000,
     "foreign_net_1d_shares": 206721,
-    "foreign_net_1d_krw": 16268942700,
+    "foreign_net_1d_krw": 16330959000,
     "foreign_net_5d_shares": 356582,
-    "foreign_net_5d_krw": 27599975100,
-    "foreign_net_1d_usd": 12185744,
-    "foreign_net_5d_usd": 20672901
+    "foreign_net_5d_krw": 27661991400,
+    "foreign_net_1d_usd": 12291207,
+    "foreign_net_5d_usd": 20819308
    },
    {
     "ticker": "086280",
@@ -649,92 +649,92 @@
     "foreign_net_1d_krw": -294993500,
     "foreign_net_5d_shares": 118155,
     "foreign_net_5d_krw": 27468873500,
-    "foreign_net_1d_usd": -220956,
-    "foreign_net_5d_usd": 20574703
+    "foreign_net_1d_usd": -222022,
+    "foreign_net_5d_usd": 20673962
    },
    {
     "ticker": "108490",
     "name_en": "ROBOTIS",
     "market": "KOSDAQ",
-    "close_krw": 289000,
+    "close_krw": 288500,
     "foreign_net_1d_shares": 17325,
-    "foreign_net_1d_krw": 5006925000,
+    "foreign_net_1d_krw": 4998262500,
     "foreign_net_5d_shares": 95596,
-    "foreign_net_5d_krw": 26865601500,
-    "foreign_net_1d_usd": 3750281,
-    "foreign_net_5d_usd": 20122841
+    "foreign_net_5d_krw": 26856939000,
+    "foreign_net_1d_usd": 3761854,
+    "foreign_net_5d_usd": 20213400
    },
    {
     "ticker": "007660",
     "name_en": "ISUPETASYS",
     "market": "KOSPI",
-    "close_krw": 73700,
+    "close_krw": 73400,
     "foreign_net_1d_shares": 141389,
-    "foreign_net_1d_krw": 10420369300,
+    "foreign_net_1d_krw": 10377952600,
     "foreign_net_5d_shares": 349684,
-    "foreign_net_5d_krw": 25791791300,
-    "foreign_net_1d_usd": 7805053,
-    "foreign_net_5d_usd": 19318537
-   },
-   {
-    "ticker": "263860",
-    "name_en": "GENIANS, INC.",
-    "market": "KOSDAQ",
-    "close_krw": 94300,
-    "foreign_net_1d_shares": 68708,
-    "foreign_net_1d_krw": 6479164400,
-    "foreign_net_5d_shares": 338983,
-    "foreign_net_5d_krw": 25254474800,
-    "foreign_net_1d_usd": 4853016,
-    "foreign_net_5d_usd": 18916077
+    "foreign_net_5d_krw": 25749374600,
+    "foreign_net_1d_usd": 7810782,
+    "foreign_net_5d_usd": 19379811
    },
    {
     "ticker": "035720",
     "name_en": "Kakao",
     "market": "KOSPI",
-    "close_krw": 31650,
+    "close_krw": 31600,
     "foreign_net_1d_shares": 169765,
-    "foreign_net_1d_krw": 5373062250,
+    "foreign_net_1d_krw": 5364574000,
     "foreign_net_5d_shares": 809844,
-    "foreign_net_5d_krw": 25209361850,
-    "foreign_net_1d_usd": 4024525,
-    "foreign_net_5d_usd": 18882286
+    "foreign_net_5d_krw": 25200873600,
+    "foreign_net_1d_usd": 4037552,
+    "foreign_net_5d_usd": 18966992
    },
    {
     "ticker": "196170",
     "name_en": "Alteogen Inc.",
     "market": "KOSDAQ",
-    "close_krw": 191200,
+    "close_krw": 190200,
     "foreign_net_1d_shares": -66922,
-    "foreign_net_1d_krw": -12795486400,
+    "foreign_net_1d_krw": -12728564400,
     "foreign_net_5d_shares": 142354,
-    "foreign_net_5d_krw": 25092397700,
-    "foreign_net_1d_usd": -9584060,
-    "foreign_net_5d_usd": 18794678
+    "foreign_net_5d_krw": 25159319700,
+    "foreign_net_1d_usd": -9579929,
+    "foreign_net_5d_usd": 18935717
    },
    {
-    "ticker": "277810",
-    "name_en": "Rainbow Robotics",
+    "ticker": "263860",
+    "name_en": "GENIANS, INC.",
     "market": "KOSDAQ",
-    "close_krw": 559000,
-    "foreign_net_1d_shares": 11255,
-    "foreign_net_1d_krw": 6291545000,
-    "foreign_net_5d_shares": 44661,
-    "foreign_net_5d_krw": 24059489000,
-    "foreign_net_1d_usd": 4712486,
-    "foreign_net_5d_usd": 18021010
+    "close_krw": 91400,
+    "foreign_net_1d_shares": 68708,
+    "foreign_net_1d_krw": 6279911200,
+    "foreign_net_5d_shares": 338983,
+    "foreign_net_5d_krw": 25055221600,
+    "foreign_net_1d_usd": 4726464,
+    "foreign_net_5d_usd": 18857369
    },
    {
     "ticker": "272210",
     "name_en": "HANWHA SYSTEMS",
     "market": "KOSPI",
-    "close_krw": 81100,
+    "close_krw": 81300,
     "foreign_net_1d_shares": 70656,
-    "foreign_net_1d_krw": 5730201600,
+    "foreign_net_1d_krw": 5744332800,
     "foreign_net_5d_shares": 306944,
-    "foreign_net_5d_krw": 24019205800,
-    "foreign_net_1d_usd": 4292029,
-    "foreign_net_5d_usd": 17990837
+    "foreign_net_5d_krw": 24033337000,
+    "foreign_net_1d_usd": 4323370,
+    "foreign_net_5d_usd": 18088266
+   },
+   {
+    "ticker": "277810",
+    "name_en": "Rainbow Robotics",
+    "market": "KOSDAQ",
+    "close_krw": 555000,
+    "foreign_net_1d_shares": 11255,
+    "foreign_net_1d_krw": 6246525000,
+    "foreign_net_5d_shares": 44661,
+    "foreign_net_5d_krw": 24014469000,
+    "foreign_net_1d_usd": 4701337,
+    "foreign_net_5d_usd": 18074065
    }
   ],
   "foreign_top_sells_5d_by_value": [
@@ -742,37 +742,37 @@
     "ticker": "005930",
     "name_en": "SamsungElectronics",
     "market": "KOSPI",
-    "close_krw": 176500,
+    "close_krw": 176100,
     "foreign_net_1d_shares": -1585456,
-    "foreign_net_1d_krw": -279832984000,
+    "foreign_net_1d_krw": -279198801600,
     "foreign_net_5d_shares": -2620619,
-    "foreign_net_5d_krw": -470385850800,
-    "foreign_net_1d_usd": -209600169,
-    "foreign_net_5d_usd": -352327850
+    "foreign_net_5d_krw": -469751668400,
+    "foreign_net_1d_usd": -210134038,
+    "foreign_net_5d_usd": -353550282
    },
    {
     "ticker": "005380",
     "name_en": "HyundaiMotor",
     "market": "KOSPI",
-    "close_krw": 318500,
+    "close_krw": 317500,
     "foreign_net_1d_shares": -74862,
-    "foreign_net_1d_krw": -23843547000,
+    "foreign_net_1d_krw": -23768685000,
     "foreign_net_5d_shares": -227254,
-    "foreign_net_5d_krw": -72245871000,
-    "foreign_net_1d_usd": -17859265,
-    "foreign_net_5d_usd": -54113516
+    "foreign_net_5d_krw": -72171009000,
+    "foreign_net_1d_usd": -17889080,
+    "foreign_net_5d_usd": -54318233
    },
    {
     "ticker": "009150",
     "name_en": "SamsungElectroMechanics",
     "market": "KOSPI",
-    "close_krw": 887000,
+    "close_krw": 888000,
     "foreign_net_1d_shares": -73424,
-    "foreign_net_1d_krw": -65127088000,
+    "foreign_net_1d_krw": -65200512000,
     "foreign_net_5d_shares": -78175,
-    "foreign_net_5d_krw": -69277881000,
-    "foreign_net_1d_usd": -48781414,
-    "foreign_net_5d_usd": -51890436
+    "foreign_net_5d_krw": -69351305000,
+    "foreign_net_1d_usd": -49072012,
+    "foreign_net_5d_usd": -52196033
    },
    {
     "ticker": "039490",
@@ -783,32 +783,32 @@
     "foreign_net_1d_krw": -5517120000,
     "foreign_net_5d_shares": -257945,
     "foreign_net_5d_krw": -63870948000,
-    "foreign_net_1d_usd": -4132427,
-    "foreign_net_5d_usd": -47840541
+    "foreign_net_1d_usd": -4152363,
+    "foreign_net_5d_usd": -48071339
    },
    {
     "ticker": "028260",
     "name_en": "SAMSUNG C&T CORPORATION",
     "market": "KOSPI",
-    "close_krw": 298500,
+    "close_krw": 299000,
     "foreign_net_1d_shares": 57668,
-    "foreign_net_1d_krw": 17213898000,
+    "foreign_net_1d_krw": 17242732000,
     "foreign_net_5d_shares": -165051,
-    "foreign_net_5d_krw": -54026628000,
-    "foreign_net_1d_usd": 12893533,
-    "foreign_net_5d_usd": -40466961
+    "foreign_net_5d_krw": -53997794000,
+    "foreign_net_1d_usd": 12977437,
+    "foreign_net_5d_usd": -40640484
    },
    {
     "ticker": "066570",
     "name_en": "LGELECTRONICS",
     "market": "KOSPI",
-    "close_krw": 169000,
+    "close_krw": 168200,
     "foreign_net_1d_shares": -36503,
-    "foreign_net_1d_krw": -6169007000,
+    "foreign_net_1d_krw": -6139804600,
     "foreign_net_5d_shares": -304329,
-    "foreign_net_5d_krw": -51921335800,
-    "foreign_net_1d_usd": -4620702,
-    "foreign_net_5d_usd": -38890057
+    "foreign_net_5d_krw": -51892133400,
+    "foreign_net_1d_usd": -4621015,
+    "foreign_net_5d_usd": -39055696
    },
    {
     "ticker": "053800",
@@ -819,32 +819,32 @@
     "foreign_net_1d_krw": -8738145000,
     "foreign_net_5d_shares": -133204,
     "foreign_net_5d_krw": -48277703000,
-    "foreign_net_1d_usd": -6545035,
-    "foreign_net_5d_usd": -36160908
+    "foreign_net_1d_usd": -6576610,
+    "foreign_net_5d_usd": -36335359
    },
    {
     "ticker": "000270",
     "name_en": "KIA CORPORATION",
     "market": "KOSPI",
-    "close_krw": 108600,
+    "close_krw": 108700,
     "foreign_net_1d_shares": -11038,
-    "foreign_net_1d_krw": -1198726800,
+    "foreign_net_1d_krw": -1199830600,
     "foreign_net_5d_shares": -422855,
-    "foreign_net_5d_krw": -46930479300,
-    "foreign_net_1d_usd": -897869,
-    "foreign_net_5d_usd": -35151812
+    "foreign_net_5d_krw": -46931583100,
+    "foreign_net_1d_usd": -903031,
+    "foreign_net_5d_usd": -35322226
    },
    {
     "ticker": "012330",
     "name_en": "HyundaiMobis",
     "market": "KOSPI",
-    "close_krw": 464000,
+    "close_krw": 462500,
     "foreign_net_1d_shares": -18746,
-    "foreign_net_1d_krw": -8698144000,
+    "foreign_net_1d_krw": -8670025000,
     "foreign_net_5d_shares": -85467,
-    "foreign_net_5d_krw": -39250542500,
-    "foreign_net_1d_usd": -6515073,
-    "foreign_net_5d_usd": -29399395
+    "foreign_net_5d_krw": -39222423500,
+    "foreign_net_1d_usd": -6525341,
+    "foreign_net_5d_usd": -29520063
    },
    {
     "ticker": "095610",
@@ -855,44 +855,44 @@
     "foreign_net_1d_krw": -7793446500,
     "foreign_net_5d_shares": -325583,
     "foreign_net_5d_krw": -34278719900,
-    "foreign_net_1d_usd": -5837438,
-    "foreign_net_5d_usd": -25675406
+    "foreign_net_1d_usd": -5865600,
+    "foreign_net_5d_usd": -25799272
    },
    {
     "ticker": "011070",
     "name_en": "LG Innotek",
     "market": "KOSPI",
-    "close_krw": 357000,
+    "close_krw": 355500,
     "foreign_net_1d_shares": -5789,
-    "foreign_net_1d_krw": -2066673000,
+    "foreign_net_1d_krw": -2057989500,
     "foreign_net_5d_shares": -91498,
-    "foreign_net_5d_krw": -32563266000,
-    "foreign_net_1d_usd": -1547977,
-    "foreign_net_5d_usd": -24390499
+    "foreign_net_5d_krw": -32554582500,
+    "foreign_net_1d_usd": -1548909,
+    "foreign_net_5d_usd": -24501631
    },
    {
     "ticker": "010130",
     "name_en": "KoreaZinc",
     "market": "KOSPI",
-    "close_krw": 968000,
+    "close_krw": 969000,
     "foreign_net_1d_shares": 2648,
-    "foreign_net_1d_krw": 2563264000,
+    "foreign_net_1d_krw": 2565912000,
     "foreign_net_5d_shares": -29715,
-    "foreign_net_5d_krw": -30533225000,
-    "foreign_net_1d_usd": 1919933,
-    "foreign_net_5d_usd": -22869960
+    "foreign_net_5d_krw": -30530577000,
+    "foreign_net_1d_usd": 1931188,
+    "foreign_net_5d_usd": -22978299
    },
    {
     "ticker": "032830",
     "name_en": "Samsung Life Insurance",
     "market": "KOSPI",
-    "close_krw": 269000,
+    "close_krw": 270000,
     "foreign_net_1d_shares": -18546,
-    "foreign_net_1d_krw": -4988874000,
+    "foreign_net_1d_krw": -5007420000,
     "foreign_net_5d_shares": -102708,
-    "foreign_net_5d_krw": -28474181500,
-    "foreign_net_1d_usd": -3736760,
-    "foreign_net_5d_usd": -21327698
+    "foreign_net_5d_krw": -28492727500,
+    "foreign_net_1d_usd": -3768746,
+    "foreign_net_5d_usd": -21444547
    },
    {
     "ticker": "006800",
@@ -903,80 +903,80 @@
     "foreign_net_1d_krw": -8824751000,
     "foreign_net_5d_shares": -1026315,
     "foreign_net_5d_krw": -27231469650,
-    "foreign_net_1d_usd": -6609904,
-    "foreign_net_5d_usd": -20396883
+    "foreign_net_1d_usd": -6641793,
+    "foreign_net_5d_usd": -20495284
    },
    {
     "ticker": "071050",
     "name_en": "KOREA INVESTMENT HOLDINGS",
     "market": "KOSPI",
-    "close_krw": 154300,
+    "close_krw": 154100,
     "foreign_net_1d_shares": -47617,
-    "foreign_net_1d_krw": -7347303100,
+    "foreign_net_1d_krw": -7337779700,
     "foreign_net_5d_shares": -179494,
-    "foreign_net_5d_krw": -26954199900,
-    "foreign_net_1d_usd": -5503268,
-    "foreign_net_5d_usd": -20189203
+    "foreign_net_5d_krw": -26944676500,
+    "foreign_net_1d_usd": -5522650,
+    "foreign_net_5d_usd": -20279434
    },
    {
     "ticker": "229640",
     "name_en": "LS Eco Energy",
     "market": "KOSPI",
-    "close_krw": 58700,
+    "close_krw": 58500,
     "foreign_net_1d_shares": 41287,
-    "foreign_net_1d_krw": 2423546900,
+    "foreign_net_1d_krw": 2415289500,
     "foreign_net_5d_shares": -551001,
-    "foreign_net_5d_krw": -26398145100,
-    "foreign_net_1d_usd": 1815282,
-    "foreign_net_5d_usd": -19772707
+    "foreign_net_5d_krw": -26406402500,
+    "foreign_net_1d_usd": 1817825,
+    "foreign_net_5d_usd": -19874312
    },
    {
     "ticker": "356680",
     "name_en": "AXGATE Co., Ltd.",
     "market": "KOSDAQ",
-    "close_krw": 26700,
+    "close_krw": 26850,
     "foreign_net_1d_shares": -204022,
-    "foreign_net_1d_krw": -5447387400,
+    "foreign_net_1d_krw": -5477990700,
     "foreign_net_5d_shares": -816012,
-    "foreign_net_5d_krw": -24262288500,
-    "foreign_net_1d_usd": -4080196,
-    "foreign_net_5d_usd": -18172910
+    "foreign_net_5d_krw": -24292891800,
+    "foreign_net_1d_usd": -4122913,
+    "foreign_net_5d_usd": -18283615
    },
    {
     "ticker": "000150",
     "name_en": "DOOSAN",
     "market": "KOSPI",
-    "close_krw": 680000,
+    "close_krw": 673000,
     "foreign_net_1d_shares": 2981,
-    "foreign_net_1d_krw": 2027080000,
+    "foreign_net_1d_krw": 2006213000,
     "foreign_net_5d_shares": -32129,
-    "foreign_net_5d_krw": -21364812000,
-    "foreign_net_1d_usd": 1518321,
-    "foreign_net_5d_usd": -16002646
+    "foreign_net_5d_krw": -21385679000,
+    "foreign_net_1d_usd": 1509941,
+    "foreign_net_5d_usd": -16095553
    },
    {
     "ticker": "004170",
     "name_en": "Shinsegae Co.,Ltd",
     "market": "KOSPI",
-    "close_krw": 293000,
+    "close_krw": 291000,
     "foreign_net_1d_shares": -20605,
-    "foreign_net_1d_krw": -6037265000,
+    "foreign_net_1d_krw": -5996055000,
     "foreign_net_5d_shares": -73856,
-    "foreign_net_5d_krw": -21323507500,
-    "foreign_net_1d_usd": -4522025,
-    "foreign_net_5d_usd": -15971708
+    "foreign_net_5d_krw": -21282297500,
+    "foreign_net_1d_usd": -4512825,
+    "foreign_net_5d_usd": -16017745
    },
    {
     "ticker": "307950",
     "name_en": "HyundaiAutoever",
     "market": "KOSPI",
-    "close_krw": 480000,
+    "close_krw": 479000,
     "foreign_net_1d_shares": -6779,
-    "foreign_net_1d_krw": -3253920000,
+    "foreign_net_1d_krw": -3247141000,
     "foreign_net_5d_shares": -44081,
-    "foreign_net_5d_krw": -20965664000,
-    "foreign_net_1d_usd": -2437247,
-    "foreign_net_5d_usd": -15703677
+    "foreign_net_5d_krw": -20958885000,
+    "foreign_net_1d_usd": -2443903,
+    "foreign_net_5d_usd": -15774334
    }
   ]
  }
