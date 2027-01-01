@@ -2,10 +2,10 @@
  "meta": {
   "title": "K-Export Stars — Foreign Flow Watch (daily derived data)",
   "as_of_trading_day": "2026-12-30",
-  "generated_at_utc": "2026-12-31T17:04:32+00:00",
+  "generated_at_utc": "2027-01-01T17:04:29+00:00",
   "universe": "2537 KOSPI/KOSDAQ common stocks (SPACs, ETFs, preferred excluded)",
   "methodology": "Daily investor net-buy (shares) from Korea Investment & Securities OpenAPI, valued at each day's close. 5d/20d figures are sums over trading days. Derived aggregates only — no raw time series.",
-  "usd_krw": 1328.67,
+  "usd_krw": 1326.8,
   "license": "CC BY 4.0 — cite 'K-Export Stars (kexportstars.com)'",
   "home": "https://kexportstars.com/foreign-flow-watch/",
   "note": "Positive = net buying, negative = net selling. KRW values are approximate (shares x daily close). Not investment advice."
@@ -21,8 +21,8 @@
     "foreign_net_1d_krw": 22156916600,
     "foreign_net_5d_shares": 688410,
     "foreign_net_5d_krw": 71264332400,
-    "foreign_net_1d_usd": 16676011,
-    "foreign_net_5d_usd": 53635839
+    "foreign_net_1d_usd": 16699514,
+    "foreign_net_5d_usd": 53711433
    },
    {
     "ticker": "003670",
@@ -33,8 +33,8 @@
     "foreign_net_1d_krw": 20640336200,
     "foreign_net_5d_shares": 319601,
     "foreign_net_5d_krw": 56877107000,
-    "foreign_net_1d_usd": 15534584,
-    "foreign_net_5d_usd": 42807548
+    "foreign_net_1d_usd": 15556478,
+    "foreign_net_5d_usd": 42867881
    },
    {
     "ticker": "028260",
@@ -45,8 +45,8 @@
     "foreign_net_1d_krw": 17242732000,
     "foreign_net_5d_shares": -165051,
     "foreign_net_5d_krw": -53997794000,
-    "foreign_net_1d_usd": 12977437,
-    "foreign_net_5d_usd": -40640484
+    "foreign_net_1d_usd": 12995728,
+    "foreign_net_5d_usd": -40697763
    },
    {
     "ticker": "086520",
@@ -57,8 +57,8 @@
     "foreign_net_1d_krw": 16330959000,
     "foreign_net_5d_shares": 356582,
     "foreign_net_5d_krw": 27661991400,
-    "foreign_net_1d_usd": 12291207,
-    "foreign_net_5d_usd": 20819308
+    "foreign_net_1d_usd": 12308531,
+    "foreign_net_5d_usd": 20848651
    },
    {
     "ticker": "207940",
@@ -69,8 +69,8 @@
     "foreign_net_1d_krw": 15959321000,
     "foreign_net_5d_shares": 5627,
     "foreign_net_5d_krw": 9447291000,
-    "foreign_net_1d_usd": 12011501,
-    "foreign_net_5d_usd": 7110336
+    "foreign_net_1d_usd": 12028430,
+    "foreign_net_5d_usd": 7120358
    },
    {
     "ticker": "079550",
@@ -81,8 +81,8 @@
     "foreign_net_1d_krw": 15157415000,
     "foreign_net_5d_shares": 90726,
     "foreign_net_5d_krw": 41063445500,
-    "foreign_net_1d_usd": 11407960,
-    "foreign_net_5d_usd": 30905676
+    "foreign_net_1d_usd": 11424039,
+    "foreign_net_5d_usd": 30949234
    },
    {
     "ticker": "003490",
@@ -93,8 +93,8 @@
     "foreign_net_1d_krw": 10646529300,
     "foreign_net_5d_shares": 1176513,
     "foreign_net_5d_krw": 34874390050,
-    "foreign_net_1d_usd": 8012922,
-    "foreign_net_5d_usd": 26247593
+    "foreign_net_1d_usd": 8024215,
+    "foreign_net_5d_usd": 26284586
    },
    {
     "ticker": "007660",
@@ -105,8 +105,8 @@
     "foreign_net_1d_krw": 10377952600,
     "foreign_net_5d_shares": 349684,
     "foreign_net_5d_krw": 25749374600,
-    "foreign_net_1d_usd": 7810782,
-    "foreign_net_5d_usd": 19379811
+    "foreign_net_1d_usd": 7821791,
+    "foreign_net_5d_usd": 19407125
    },
    {
     "ticker": "034730",
@@ -117,8 +117,8 @@
     "foreign_net_1d_krw": 9938760000,
     "foreign_net_5d_shares": 12553,
     "foreign_net_5d_krw": 6555045000,
-    "foreign_net_1d_usd": 7480232,
-    "foreign_net_5d_usd": 4933539
+    "foreign_net_1d_usd": 7490775,
+    "foreign_net_5d_usd": 4940492
    },
    {
     "ticker": "352820",
@@ -129,8 +129,8 @@
     "foreign_net_1d_krw": 9347867100,
     "foreign_net_5d_shares": 84146,
     "foreign_net_5d_krw": 15587846800,
-    "foreign_net_1d_usd": 7035507,
-    "foreign_net_5d_usd": 11731917
+    "foreign_net_1d_usd": 7045423,
+    "foreign_net_5d_usd": 11748452
    },
    {
     "ticker": "323280",
@@ -141,8 +141,8 @@
     "foreign_net_1d_krw": 8970966900,
     "foreign_net_5d_shares": 206598,
     "foreign_net_5d_krw": 10648364000,
-    "foreign_net_1d_usd": 6751840,
-    "foreign_net_5d_usd": 8014303
+    "foreign_net_1d_usd": 6761356,
+    "foreign_net_5d_usd": 8025598
    },
    {
     "ticker": "128940",
@@ -153,8 +153,8 @@
     "foreign_net_1d_krw": 7896283500,
     "foreign_net_5d_shares": 36901,
     "foreign_net_5d_krw": 16631323000,
-    "foreign_net_1d_usd": 5942998,
-    "foreign_net_5d_usd": 12517271
+    "foreign_net_1d_usd": 5951374,
+    "foreign_net_5d_usd": 12534913
    },
    {
     "ticker": "054920",
@@ -165,8 +165,8 @@
     "foreign_net_1d_krw": 7655169060,
     "foreign_net_5d_shares": 641347,
     "foreign_net_5d_krw": 5796527590,
-    "foreign_net_1d_usd": 5761528,
-    "foreign_net_5d_usd": 4362654
+    "foreign_net_1d_usd": 5769648,
+    "foreign_net_5d_usd": 4368803
    },
    {
     "ticker": "042510",
@@ -177,8 +177,8 @@
     "foreign_net_1d_krw": 7653077850,
     "foreign_net_5d_shares": 515687,
     "foreign_net_5d_krw": 14679797850,
-    "foreign_net_1d_usd": 5759954,
-    "foreign_net_5d_usd": 11048490
+    "foreign_net_1d_usd": 5768072,
+    "foreign_net_5d_usd": 11064062
    },
    {
     "ticker": "267260",
@@ -189,8 +189,8 @@
     "foreign_net_1d_krw": 7118500000,
     "foreign_net_5d_shares": 24558,
     "foreign_net_5d_krw": 14262665000,
-    "foreign_net_1d_usd": 5357613,
-    "foreign_net_5d_usd": 10734542
+    "foreign_net_1d_usd": 5365164,
+    "foreign_net_5d_usd": 10749672
    },
    {
     "ticker": "010140",
@@ -201,8 +201,8 @@
     "foreign_net_1d_krw": 6797579320,
     "foreign_net_5d_shares": 1772841,
     "foreign_net_5d_krw": 27720005770,
-    "foreign_net_1d_usd": 5116078,
-    "foreign_net_5d_usd": 20862972
+    "foreign_net_1d_usd": 5123288,
+    "foreign_net_5d_usd": 20892376
    },
    {
     "ticker": "263860",
@@ -213,8 +213,8 @@
     "foreign_net_1d_krw": 6279911200,
     "foreign_net_5d_shares": 338983,
     "foreign_net_5d_krw": 25055221600,
-    "foreign_net_1d_usd": 4726464,
-    "foreign_net_5d_usd": 18857369
+    "foreign_net_1d_usd": 4733126,
+    "foreign_net_5d_usd": 18883947
    },
    {
     "ticker": "277810",
@@ -225,8 +225,8 @@
     "foreign_net_1d_krw": 6246525000,
     "foreign_net_5d_shares": 44661,
     "foreign_net_5d_krw": 24014469000,
-    "foreign_net_1d_usd": 4701337,
-    "foreign_net_5d_usd": 18074065
+    "foreign_net_1d_usd": 4707963,
+    "foreign_net_5d_usd": 18099539
    },
    {
     "ticker": "272210",
@@ -237,8 +237,8 @@
     "foreign_net_1d_krw": 5744332800,
     "foreign_net_5d_shares": 306944,
     "foreign_net_5d_krw": 24033337000,
-    "foreign_net_1d_usd": 4323370,
-    "foreign_net_5d_usd": 18088266
+    "foreign_net_1d_usd": 4329464,
+    "foreign_net_5d_usd": 18113760
    },
    {
     "ticker": "052400",
@@ -249,8 +249,8 @@
     "foreign_net_1d_krw": 5732346400,
     "foreign_net_5d_shares": 394913,
     "foreign_net_5d_krw": 12734011000,
-    "foreign_net_1d_usd": 4314349,
-    "foreign_net_5d_usd": 9584028
+    "foreign_net_1d_usd": 4320430,
+    "foreign_net_5d_usd": 9597536
    }
   ],
   "foreign_top_sells_1d_by_value": [
@@ -263,8 +263,8 @@
     "foreign_net_1d_krw": -279198801600,
     "foreign_net_5d_shares": -2620619,
     "foreign_net_5d_krw": -469751668400,
-    "foreign_net_1d_usd": -210134038,
-    "foreign_net_5d_usd": -353550282
+    "foreign_net_1d_usd": -210430201,
+    "foreign_net_5d_usd": -354048576
    },
    {
     "ticker": "009150",
@@ -275,8 +275,8 @@
     "foreign_net_1d_krw": -65200512000,
     "foreign_net_5d_shares": -78175,
     "foreign_net_5d_krw": -69351305000,
-    "foreign_net_1d_usd": -49072012,
-    "foreign_net_5d_usd": -52196033
+    "foreign_net_1d_usd": -49141174,
+    "foreign_net_5d_usd": -52269598
    },
    {
     "ticker": "005380",
@@ -287,8 +287,8 @@
     "foreign_net_1d_krw": -23768685000,
     "foreign_net_5d_shares": -227254,
     "foreign_net_5d_krw": -72171009000,
-    "foreign_net_1d_usd": -17889080,
-    "foreign_net_5d_usd": -54318233
+    "foreign_net_1d_usd": -17914293,
+    "foreign_net_5d_usd": -54394789
    },
    {
     "ticker": "196170",
@@ -299,8 +299,8 @@
     "foreign_net_1d_krw": -12728564400,
     "foreign_net_5d_shares": 142354,
     "foreign_net_5d_krw": 25159319700,
-    "foreign_net_1d_usd": -9579929,
-    "foreign_net_5d_usd": 18935717
+    "foreign_net_1d_usd": -9593431,
+    "foreign_net_5d_usd": 18962405
    },
    {
     "ticker": "310210",
@@ -311,8 +311,8 @@
     "foreign_net_1d_krw": -10568890000,
     "foreign_net_5d_shares": -51185,
     "foreign_net_5d_krw": -13015513500,
-    "foreign_net_1d_usd": -7954488,
-    "foreign_net_5d_usd": -9795896
+    "foreign_net_1d_usd": -7965699,
+    "foreign_net_5d_usd": -9809702
    },
    {
     "ticker": "000250",
@@ -323,8 +323,8 @@
     "foreign_net_1d_krw": -10469493000,
     "foreign_net_5d_shares": -23300,
     "foreign_net_5d_krw": -6796717700,
-    "foreign_net_1d_usd": -7879679,
-    "foreign_net_5d_usd": -5115429
+    "foreign_net_1d_usd": -7890784,
+    "foreign_net_5d_usd": -5122639
    },
    {
     "ticker": "278470",
@@ -335,8 +335,8 @@
     "foreign_net_1d_krw": -10303212000,
     "foreign_net_5d_shares": -50942,
     "foreign_net_5d_krw": -15038787500,
-    "foreign_net_1d_usd": -7754530,
-    "foreign_net_5d_usd": -11318677
+    "foreign_net_1d_usd": -7765459,
+    "foreign_net_5d_usd": -11334630
    },
    {
     "ticker": "010060",
@@ -347,8 +347,8 @@
     "foreign_net_1d_krw": -9354710500,
     "foreign_net_5d_shares": -33309,
     "foreign_net_5d_krw": -9204472100,
-    "foreign_net_1d_usd": -7040657,
-    "foreign_net_5d_usd": -6927583
+    "foreign_net_1d_usd": -7050580,
+    "foreign_net_5d_usd": -6937347
    },
    {
     "ticker": "006800",
@@ -359,8 +359,8 @@
     "foreign_net_1d_krw": -8824751000,
     "foreign_net_5d_shares": -1026315,
     "foreign_net_5d_krw": -27231469650,
-    "foreign_net_1d_usd": -6641793,
-    "foreign_net_5d_usd": -20495284
+    "foreign_net_1d_usd": -6651154,
+    "foreign_net_5d_usd": -20524170
    },
    {
     "ticker": "053800",
@@ -371,8 +371,8 @@
     "foreign_net_1d_krw": -8738145000,
     "foreign_net_5d_shares": -133204,
     "foreign_net_5d_krw": -48277703000,
-    "foreign_net_1d_usd": -6576610,
-    "foreign_net_5d_usd": -36335359
+    "foreign_net_1d_usd": -6585879,
+    "foreign_net_5d_usd": -36386570
    },
    {
     "ticker": "012330",
@@ -383,8 +383,8 @@
     "foreign_net_1d_krw": -8670025000,
     "foreign_net_5d_shares": -85467,
     "foreign_net_5d_krw": -39222423500,
-    "foreign_net_1d_usd": -6525341,
-    "foreign_net_5d_usd": -29520063
+    "foreign_net_1d_usd": -6534538,
+    "foreign_net_5d_usd": -29561669
    },
    {
     "ticker": "373220",
@@ -395,8 +395,8 @@
     "foreign_net_1d_krw": -8083542000,
     "foreign_net_5d_shares": 1563,
     "foreign_net_5d_krw": -333716000,
-    "foreign_net_1d_usd": -6083935,
-    "foreign_net_5d_usd": -251165
+    "foreign_net_1d_usd": -6092510,
+    "foreign_net_5d_usd": -251519
    },
    {
     "ticker": "095610",
@@ -407,8 +407,8 @@
     "foreign_net_1d_krw": -7793446500,
     "foreign_net_5d_shares": -325583,
     "foreign_net_5d_krw": -34278719900,
-    "foreign_net_1d_usd": -5865600,
-    "foreign_net_5d_usd": -25799272
+    "foreign_net_1d_usd": -5873867,
+    "foreign_net_5d_usd": -25835634
    },
    {
     "ticker": "445680",
@@ -419,8 +419,8 @@
     "foreign_net_1d_krw": -7441902000,
     "foreign_net_5d_shares": -224139,
     "foreign_net_5d_krw": -15129456800,
-    "foreign_net_1d_usd": -5601016,
-    "foreign_net_5d_usd": -11386918
+    "foreign_net_1d_usd": -5608910,
+    "foreign_net_5d_usd": -11402967
    },
    {
     "ticker": "071050",
@@ -431,8 +431,8 @@
     "foreign_net_1d_krw": -7337779700,
     "foreign_net_5d_shares": -179494,
     "foreign_net_5d_krw": -26944676500,
-    "foreign_net_1d_usd": -5522650,
-    "foreign_net_5d_usd": -20279434
+    "foreign_net_1d_usd": -5530434,
+    "foreign_net_5d_usd": -20308016
    },
    {
     "ticker": "486990",
@@ -443,8 +443,8 @@
     "foreign_net_1d_krw": -6381272850,
     "foreign_net_5d_shares": 74901,
     "foreign_net_5d_krw": 853418520,
-    "foreign_net_1d_usd": -4802752,
-    "foreign_net_5d_usd": 642310
+    "foreign_net_1d_usd": -4809521,
+    "foreign_net_5d_usd": 643216
    },
    {
     "ticker": "009830",
@@ -455,8 +455,8 @@
     "foreign_net_1d_krw": -6213671100,
     "foreign_net_5d_shares": -56860,
     "foreign_net_5d_krw": -2042329250,
-    "foreign_net_1d_usd": -4676610,
-    "foreign_net_5d_usd": -1537123
+    "foreign_net_1d_usd": -4683201,
+    "foreign_net_5d_usd": -1539289
    },
    {
     "ticker": "066570",
@@ -467,8 +467,8 @@
     "foreign_net_1d_krw": -6139804600,
     "foreign_net_5d_shares": -304329,
     "foreign_net_5d_krw": -51892133400,
-    "foreign_net_1d_usd": -4621015,
-    "foreign_net_5d_usd": -39055696
+    "foreign_net_1d_usd": -4627528,
+    "foreign_net_5d_usd": -39110741
    },
    {
     "ticker": "226950",
@@ -479,8 +479,8 @@
     "foreign_net_1d_krw": -6067480900,
     "foreign_net_5d_shares": 18363,
     "foreign_net_5d_krw": 1375642200,
-    "foreign_net_1d_usd": -4566582,
-    "foreign_net_5d_usd": 1035353
+    "foreign_net_1d_usd": -4573018,
+    "foreign_net_5d_usd": 1036812
    },
    {
     "ticker": "004170",
@@ -491,8 +491,8 @@
     "foreign_net_1d_krw": -5996055000,
     "foreign_net_5d_shares": -73856,
     "foreign_net_5d_krw": -21282297500,
-    "foreign_net_1d_usd": -4512825,
-    "foreign_net_5d_usd": -16017745
+    "foreign_net_1d_usd": -4519185,
+    "foreign_net_5d_usd": -16040320
    }
   ],
   "foreign_top_buys_5d_by_value": [
@@ -505,8 +505,8 @@
     "foreign_net_1d_krw": 4801763500,
     "foreign_net_5d_shares": 462301,
     "foreign_net_5d_krw": 210950405500,
-    "foreign_net_1d_usd": 3613962,
-    "foreign_net_5d_usd": 158768090
+    "foreign_net_1d_usd": 3619056,
+    "foreign_net_5d_usd": 158991858
    },
    {
     "ticker": "000660",
@@ -517,8 +517,8 @@
     "foreign_net_1d_krw": 5364852000,
     "foreign_net_5d_shares": 81246,
     "foreign_net_5d_krw": 83633286000,
-    "foreign_net_1d_usd": 4037761,
-    "foreign_net_5d_usd": 62945113
+    "foreign_net_1d_usd": 4043452,
+    "foreign_net_5d_usd": 63033828
    },
    {
     "ticker": "064400",
@@ -529,8 +529,8 @@
     "foreign_net_1d_krw": 22156916600,
     "foreign_net_5d_shares": 688410,
     "foreign_net_5d_krw": 71264332400,
-    "foreign_net_1d_usd": 16676011,
-    "foreign_net_5d_usd": 53635839
+    "foreign_net_1d_usd": 16699514,
+    "foreign_net_5d_usd": 53711433
    },
    {
     "ticker": "068270",
@@ -541,8 +541,8 @@
     "foreign_net_1d_krw": -3501682500,
     "foreign_net_5d_shares": 263486,
     "foreign_net_5d_krw": 57553699000,
-    "foreign_net_1d_usd": -2635479,
-    "foreign_net_5d_usd": 43316773
+    "foreign_net_1d_usd": -2639194,
+    "foreign_net_5d_usd": 43377824
    },
    {
     "ticker": "003670",
@@ -553,8 +553,8 @@
     "foreign_net_1d_krw": 20640336200,
     "foreign_net_5d_shares": 319601,
     "foreign_net_5d_krw": 56877107000,
-    "foreign_net_1d_usd": 15534584,
-    "foreign_net_5d_usd": 42807548
+    "foreign_net_1d_usd": 15556478,
+    "foreign_net_5d_usd": 42867881
    },
    {
     "ticker": "079550",
@@ -565,8 +565,8 @@
     "foreign_net_1d_krw": 15157415000,
     "foreign_net_5d_shares": 90726,
     "foreign_net_5d_krw": 41063445500,
-    "foreign_net_1d_usd": 11407960,
-    "foreign_net_5d_usd": 30905676
+    "foreign_net_1d_usd": 11424039,
+    "foreign_net_5d_usd": 30949234
    },
    {
     "ticker": "003490",
@@ -577,8 +577,8 @@
     "foreign_net_1d_krw": 10646529300,
     "foreign_net_5d_shares": 1176513,
     "foreign_net_5d_krw": 34874390050,
-    "foreign_net_1d_usd": 8012922,
-    "foreign_net_5d_usd": 26247593
+    "foreign_net_1d_usd": 8024215,
+    "foreign_net_5d_usd": 26284586
    },
    {
     "ticker": "178320",
@@ -589,8 +589,8 @@
     "foreign_net_1d_krw": 3171367650,
     "foreign_net_5d_shares": 973819,
     "foreign_net_5d_krw": 34420662850,
-    "foreign_net_1d_usd": 2386874,
-    "foreign_net_5d_usd": 25906103
+    "foreign_net_1d_usd": 2390238,
+    "foreign_net_5d_usd": 25942615
    },
    {
     "ticker": "298040",
@@ -601,8 +601,8 @@
     "foreign_net_1d_krw": -5372248000,
     "foreign_net_5d_shares": 14352,
     "foreign_net_5d_krw": 33165583000,
-    "foreign_net_1d_usd": -4043327,
-    "foreign_net_5d_usd": 24961489
+    "foreign_net_1d_usd": -4049026,
+    "foreign_net_5d_usd": 24996670
    },
    {
     "ticker": "010140",
@@ -613,8 +613,8 @@
     "foreign_net_1d_krw": 6797579320,
     "foreign_net_5d_shares": 1772841,
     "foreign_net_5d_krw": 27720005770,
-    "foreign_net_1d_usd": 5116078,
-    "foreign_net_5d_usd": 20862972
+    "foreign_net_1d_usd": 5123288,
+    "foreign_net_5d_usd": 20892376
    },
    {
     "ticker": "353200",
@@ -625,8 +625,8 @@
     "foreign_net_1d_krw": -1367957400,
     "foreign_net_5d_shares": 350160,
     "foreign_net_5d_krw": 27672409900,
-    "foreign_net_1d_usd": -1029569,
-    "foreign_net_5d_usd": 20827150
+    "foreign_net_1d_usd": -1031020,
+    "foreign_net_5d_usd": 20856504
    },
    {
     "ticker": "086520",
@@ -637,8 +637,8 @@
     "foreign_net_1d_krw": 16330959000,
     "foreign_net_5d_shares": 356582,
     "foreign_net_5d_krw": 27661991400,
-    "foreign_net_1d_usd": 12291207,
-    "foreign_net_5d_usd": 20819308
+    "foreign_net_1d_usd": 12308531,
+    "foreign_net_5d_usd": 20848651
    },
    {
     "ticker": "086280",
@@ -649,8 +649,8 @@
     "foreign_net_1d_krw": -294993500,
     "foreign_net_5d_shares": 118155,
     "foreign_net_5d_krw": 27468873500,
-    "foreign_net_1d_usd": -222022,
-    "foreign_net_5d_usd": 20673962
+    "foreign_net_1d_usd": -222335,
+    "foreign_net_5d_usd": 20703100
    },
    {
     "ticker": "108490",
@@ -661,8 +661,8 @@
     "foreign_net_1d_krw": 4998262500,
     "foreign_net_5d_shares": 95596,
     "foreign_net_5d_krw": 26856939000,
-    "foreign_net_1d_usd": 3761854,
-    "foreign_net_5d_usd": 20213400
+    "foreign_net_1d_usd": 3767156,
+    "foreign_net_5d_usd": 20241889
    },
    {
     "ticker": "007660",
@@ -673,8 +673,8 @@
     "foreign_net_1d_krw": 10377952600,
     "foreign_net_5d_shares": 349684,
     "foreign_net_5d_krw": 25749374600,
-    "foreign_net_1d_usd": 7810782,
-    "foreign_net_5d_usd": 19379811
+    "foreign_net_1d_usd": 7821791,
+    "foreign_net_5d_usd": 19407125
    },
    {
     "ticker": "035720",
@@ -685,8 +685,8 @@
     "foreign_net_1d_krw": 5364574000,
     "foreign_net_5d_shares": 809844,
     "foreign_net_5d_krw": 25200873600,
-    "foreign_net_1d_usd": 4037552,
-    "foreign_net_5d_usd": 18966992
+    "foreign_net_1d_usd": 4043242,
+    "foreign_net_5d_usd": 18993724
    },
    {
     "ticker": "196170",
@@ -697,8 +697,8 @@
     "foreign_net_1d_krw": -12728564400,
     "foreign_net_5d_shares": 142354,
     "foreign_net_5d_krw": 25159319700,
-    "foreign_net_1d_usd": -9579929,
-    "foreign_net_5d_usd": 18935717
+    "foreign_net_1d_usd": -9593431,
+    "foreign_net_5d_usd": 18962405
    },
    {
     "ticker": "263860",
@@ -709,8 +709,8 @@
     "foreign_net_1d_krw": 6279911200,
     "foreign_net_5d_shares": 338983,
     "foreign_net_5d_krw": 25055221600,
-    "foreign_net_1d_usd": 4726464,
-    "foreign_net_5d_usd": 18857369
+    "foreign_net_1d_usd": 4733126,
+    "foreign_net_5d_usd": 18883947
    },
    {
     "ticker": "272210",
@@ -721,8 +721,8 @@
     "foreign_net_1d_krw": 5744332800,
     "foreign_net_5d_shares": 306944,
     "foreign_net_5d_krw": 24033337000,
-    "foreign_net_1d_usd": 4323370,
-    "foreign_net_5d_usd": 18088266
+    "foreign_net_1d_usd": 4329464,
+    "foreign_net_5d_usd": 18113760
    },
    {
     "ticker": "277810",
@@ -733,8 +733,8 @@
     "foreign_net_1d_krw": 6246525000,
     "foreign_net_5d_shares": 44661,
     "foreign_net_5d_krw": 24014469000,
-    "foreign_net_1d_usd": 4701337,
-    "foreign_net_5d_usd": 18074065
+    "foreign_net_1d_usd": 4707963,
+    "foreign_net_5d_usd": 18099539
    }
   ],
   "foreign_top_sells_5d_by_value": [
@@ -747,8 +747,8 @@
     "foreign_net_1d_krw": -279198801600,
     "foreign_net_5d_shares": -2620619,
     "foreign_net_5d_krw": -469751668400,
-    "foreign_net_1d_usd": -210134038,
-    "foreign_net_5d_usd": -353550282
+    "foreign_net_1d_usd": -210430201,
+    "foreign_net_5d_usd": -354048576
    },
    {
     "ticker": "005380",
@@ -759,8 +759,8 @@
     "foreign_net_1d_krw": -23768685000,
     "foreign_net_5d_shares": -227254,
     "foreign_net_5d_krw": -72171009000,
-    "foreign_net_1d_usd": -17889080,
-    "foreign_net_5d_usd": -54318233
+    "foreign_net_1d_usd": -17914293,
+    "foreign_net_5d_usd": -54394789
    },
    {
     "ticker": "009150",
@@ -771,8 +771,8 @@
     "foreign_net_1d_krw": -65200512000,
     "foreign_net_5d_shares": -78175,
     "foreign_net_5d_krw": -69351305000,
-    "foreign_net_1d_usd": -49072012,
-    "foreign_net_5d_usd": -52196033
+    "foreign_net_1d_usd": -49141174,
+    "foreign_net_5d_usd": -52269598
    },
    {
     "ticker": "039490",
@@ -783,8 +783,8 @@
     "foreign_net_1d_krw": -5517120000,
     "foreign_net_5d_shares": -257945,
     "foreign_net_5d_krw": -63870948000,
-    "foreign_net_1d_usd": -4152363,
-    "foreign_net_5d_usd": -48071339
+    "foreign_net_1d_usd": -4158215,
+    "foreign_net_5d_usd": -48139091
    },
    {
     "ticker": "028260",
@@ -795,8 +795,8 @@
     "foreign_net_1d_krw": 17242732000,
     "foreign_net_5d_shares": -165051,
     "foreign_net_5d_krw": -53997794000,
-    "foreign_net_1d_usd": 12977437,
-    "foreign_net_5d_usd": -40640484
+    "foreign_net_1d_usd": 12995728,
+    "foreign_net_5d_usd": -40697763
    },
    {
     "ticker": "066570",
@@ -807,8 +807,8 @@
     "foreign_net_1d_krw": -6139804600,
     "foreign_net_5d_shares": -304329,
     "foreign_net_5d_krw": -51892133400,
-    "foreign_net_1d_usd": -4621015,
-    "foreign_net_5d_usd": -39055696
+    "foreign_net_1d_usd": -4627528,
+    "foreign_net_5d_usd": -39110741
    },
    {
     "ticker": "053800",
@@ -819,8 +819,8 @@
     "foreign_net_1d_krw": -8738145000,
     "foreign_net_5d_shares": -133204,
     "foreign_net_5d_krw": -48277703000,
-    "foreign_net_1d_usd": -6576610,
-    "foreign_net_5d_usd": -36335359
+    "foreign_net_1d_usd": -6585879,
+    "foreign_net_5d_usd": -36386570
    },
    {
     "ticker": "000270",
@@ -831,8 +831,8 @@
     "foreign_net_1d_krw": -1199830600,
     "foreign_net_5d_shares": -422855,
     "foreign_net_5d_krw": -46931583100,
-    "foreign_net_1d_usd": -903031,
-    "foreign_net_5d_usd": -35322226
+    "foreign_net_1d_usd": -904304,
+    "foreign_net_5d_usd": -35372009
    },
    {
     "ticker": "012330",
@@ -843,8 +843,8 @@
     "foreign_net_1d_krw": -8670025000,
     "foreign_net_5d_shares": -85467,
     "foreign_net_5d_krw": -39222423500,
-    "foreign_net_1d_usd": -6525341,
-    "foreign_net_5d_usd": -29520063
+    "foreign_net_1d_usd": -6534538,
+    "foreign_net_5d_usd": -29561669
    },
    {
     "ticker": "095610",
@@ -855,8 +855,8 @@
     "foreign_net_1d_krw": -7793446500,
     "foreign_net_5d_shares": -325583,
     "foreign_net_5d_krw": -34278719900,
-    "foreign_net_1d_usd": -5865600,
-    "foreign_net_5d_usd": -25799272
+    "foreign_net_1d_usd": -5873867,
+    "foreign_net_5d_usd": -25835634
    },
    {
     "ticker": "011070",
@@ -867,8 +867,8 @@
     "foreign_net_1d_krw": -2057989500,
     "foreign_net_5d_shares": -91498,
     "foreign_net_5d_krw": -32554582500,
-    "foreign_net_1d_usd": -1548909,
-    "foreign_net_5d_usd": -24501631
+    "foreign_net_1d_usd": -1551092,
+    "foreign_net_5d_usd": -24536163
    },
    {
     "ticker": "010130",
@@ -879,8 +879,8 @@
     "foreign_net_1d_krw": 2565912000,
     "foreign_net_5d_shares": -29715,
     "foreign_net_5d_krw": -30530577000,
-    "foreign_net_1d_usd": 1931188,
-    "foreign_net_5d_usd": -22978299
+    "foreign_net_1d_usd": 1933910,
+    "foreign_net_5d_usd": -23010684
    },
    {
     "ticker": "032830",
@@ -891,8 +891,8 @@
     "foreign_net_1d_krw": -5007420000,
     "foreign_net_5d_shares": -102708,
     "foreign_net_5d_krw": -28492727500,
-    "foreign_net_1d_usd": -3768746,
-    "foreign_net_5d_usd": -21444547
+    "foreign_net_1d_usd": -3774058,
+    "foreign_net_5d_usd": -21474771
    },
    {
     "ticker": "006800",
@@ -903,8 +903,8 @@
     "foreign_net_1d_krw": -8824751000,
     "foreign_net_5d_shares": -1026315,
     "foreign_net_5d_krw": -27231469650,
-    "foreign_net_1d_usd": -6641793,
-    "foreign_net_5d_usd": -20495284
+    "foreign_net_1d_usd": -6651154,
+    "foreign_net_5d_usd": -20524170
    },
    {
     "ticker": "071050",
@@ -915,8 +915,8 @@
     "foreign_net_1d_krw": -7337779700,
     "foreign_net_5d_shares": -179494,
     "foreign_net_5d_krw": -26944676500,
-    "foreign_net_1d_usd": -5522650,
-    "foreign_net_5d_usd": -20279434
+    "foreign_net_1d_usd": -5530434,
+    "foreign_net_5d_usd": -20308016
    },
    {
     "ticker": "229640",
@@ -927,8 +927,8 @@
     "foreign_net_1d_krw": 2415289500,
     "foreign_net_5d_shares": -551001,
     "foreign_net_5d_krw": -26406402500,
-    "foreign_net_1d_usd": 1817825,
-    "foreign_net_5d_usd": -19874312
+    "foreign_net_1d_usd": 1820387,
+    "foreign_net_5d_usd": -19902323
    },
    {
     "ticker": "356680",
@@ -939,8 +939,8 @@
     "foreign_net_1d_krw": -5477990700,
     "foreign_net_5d_shares": -816012,
     "foreign_net_5d_krw": -24292891800,
-    "foreign_net_1d_usd": -4122913,
-    "foreign_net_5d_usd": -18283615
+    "foreign_net_1d_usd": -4128724,
+    "foreign_net_5d_usd": -18309384
    },
    {
     "ticker": "000150",
@@ -951,8 +951,8 @@
     "foreign_net_1d_krw": 2006213000,
     "foreign_net_5d_shares": -32129,
     "foreign_net_5d_krw": -21385679000,
-    "foreign_net_1d_usd": 1509941,
-    "foreign_net_5d_usd": -16095553
+    "foreign_net_1d_usd": 1512069,
+    "foreign_net_5d_usd": -16118238
    },
    {
     "ticker": "004170",
@@ -963,8 +963,8 @@
     "foreign_net_1d_krw": -5996055000,
     "foreign_net_5d_shares": -73856,
     "foreign_net_5d_krw": -21282297500,
-    "foreign_net_1d_usd": -4512825,
-    "foreign_net_5d_usd": -16017745
+    "foreign_net_1d_usd": -4519185,
+    "foreign_net_5d_usd": -16040320
    },
    {
     "ticker": "307950",
@@ -975,8 +975,8 @@
     "foreign_net_1d_krw": -3247141000,
     "foreign_net_5d_shares": -44081,
     "foreign_net_5d_krw": -20958885000,
-    "foreign_net_1d_usd": -2443903,
-    "foreign_net_5d_usd": -15774334
+    "foreign_net_1d_usd": -2447348,
+    "foreign_net_5d_usd": -15796566
    }
   ]
  }
